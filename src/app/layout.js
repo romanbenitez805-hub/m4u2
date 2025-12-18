@@ -1,5 +1,5 @@
 
-import "./globals.css";
+import "@/styles/globals.css";
 
 import Nav from "@/components/nav";
 
@@ -16,7 +16,7 @@ export default function RootLayout({ children }) {
         <header>
           <div className="holder">
             <div className="logo">
-              <img src="img/undefined.jpg" alt="Logo" width="100" alt="RomeoCute Logo" />
+              <img src="/img/con luzz.png" alt="Logo" width="100" alt="RomeoCute Logo" />
               <h1>RomeoCute</h1>
             </div>
           </div>
